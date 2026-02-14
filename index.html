@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Connect</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PHONE CONTAINER -->
+<div class="phone">
+
+    <!-- LOGIN SCREEN -->
+    <div id="loginScreen" class="screen active">
+        <h2>Campus Connect</h2>
+        <p class="subtitle">Student Login</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button class="primary" onclick="login()">Login</button>
+    </div>
+
+
+    <!-- MAIN APP -->
+    <div id="appScreen" class="screen">
+
+        <header>Campus Connect</header>
+
+        <!-- PAGES -->
+
+        <div id="home" class="page active">
+            <h3>Welcome Student 👋</h3>
+            <div class="card">📢 New semester begins Monday</div>
+            <div class="card">🎓 Project presentations next week</div>
+        </div>
+
+        <div id="announcements" class="page">
+            <h3>Announcements</h3>
+            <div class="card">Mid-sem exams start March 5</div>
+            <div class="card">Library open 24/7</div>
+        </div>
+
+        <div id="events" class="page">
+            <h3>Campus Events</h3>
+            <div class="card">Tech Seminar — Friday</div>
+            <div class="card">Football Finals — Saturday</div>
+        </div>
+
+        <div id="contact" class="page">
+            <h3>Contact Lecturers</h3>
+            <div class="card">Dr Mensah — IT Dept</div>
+            <div class="card">Email: lecturer@school.edu</div>
+        </div>
+
+        <div id="chat" class="page">
+            <h3>Student Chat</h3>
+            <div id="chatBox"></div>
+
+            <div class="chatInput">
+                <input type="text" id="messageInput" placeholder="Type message...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('announcements')">News</button>
+            <button onclick="showPage('events')">Events</button>
+            <button onclick="showPage('chat')">Chat</button>
+            <button onclick="showPage('contact')">Contact</button>
+        </nav>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
